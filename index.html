@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Lineage Registry</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header><div class="brand"><span class="logo">◈</span><div><h1>Data Lineage &amp; Reproducibility Registry</h1>
+<small>Trace every dashboard metric back to its source files</small></div></div>
+<span class="pill">DB: {{ mode }}</span></header>
+<nav>
+ <button class="tab active" data-tab="dash">Dashboard</button><button class="tab" data-tab="assets">Data Assets</button>
+ <button class="tab" data-tab="runs">Run History</button><button class="tab" data-tab="lineage">Lineage Report</button>
+</nav>
+<main>
+<section id="dash" class="panel active">
+ <div class="cards" id="cards"></div>
+ <div class="grid2">
+  <div class="card"><h3>Revenue by Region (latest run)</h3><canvas id="c1" width="560" height="320"></canvas></div>
+  <div class="card"><h3>Rows In vs Clean Rows Out per Run</h3><canvas id="c2" width="560" height="320"></canvas></div>
+ </div>
+ <div class="card"><h3>Run a new pipeline</h3>
+  <div class="row"><input id="runNote" placeholder="Run note (optional)"><button class="btn" onclick="startRun()">▶ Run Pipeline</button></div>
+  <p id="runMsg" class="muted"></p></div>
+</section>
+<section id="assets" class="panel"><div class="bar"><h2>Data Assets</h2><button class="btn" onclick="assetDlg()">+ Add Asset</button></div>
+ <div class="card"><table id="assetTbl"></table></div></section>
+<section id="runs" class="panel"><div class="bar"><h2>Run History</h2>
+ <div class="row"><input id="q" placeholder="Search runs, versions, files…" oninput="loadRuns()">
+ <select id="st" onchange="loadRuns()"><option value="">All status</option><option>PASS</option><option>WARN</option><option>FAIL</option></select></div></div>
+ <div class="card"><table id="runTbl"></table></div></section>
+<section id="lineage" class="panel"><div class="bar"><h2>Lineage Report</h2>
+ <div class="row"><select id="lm" onchange="loadLineage()"></select><select id="lr" onchange="loadLineage()"></select></div></div>
+ <div id="lin"></div></section>
+</main>
+<dialog id="dlg"><form method="dialog" id="frm"></form></dialog>
+<footer>Data Lineage Registry · Flask + MongoDB · Transformation v1.2.0</footer>
+<script src="/static/app.js"></script></body></html>

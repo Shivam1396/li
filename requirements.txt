@@ -1,0 +1,5 @@
+flask
+pymongo
+pandas
+matplotlib
+mongomock   # only used as an automatic fallback when MongoDB is not running

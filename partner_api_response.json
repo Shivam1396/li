@@ -1,0 +1,276 @@
+{
+  "source": "partner_api_mock",
+  "fetched_at": "2026-11-30T09:00:00",
+  "orders": [
+    {
+      "order_id": "ORD-0081",
+      "order_date": "2026-11-15",
+      "region": "West",
+      "product": "Keyboard",
+      "quantity": 5,
+      "unit_price": 1500,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0082",
+      "order_date": "2026-11-18",
+      "region": "South",
+      "product": "Monitor",
+      "quantity": 5,
+      "unit_price": 12000,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0002",
+      "order_date": "2026-11-01",
+      "region": "West",
+      "product": "Headset",
+      "quantity": 2,
+      "unit_price": 3200,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0084",
+      "order_date": "2026-11-01",
+      "region": "South",
+      "product": "Headset",
+      "quantity": 2,
+      "unit_price": 3200,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0085",
+      "order_date": "2026-11-16",
+      "region": "North",
+      "product": "Monitor",
+      "quantity": 5,
+      "unit_price": 12000,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0086",
+      "order_date": "2026-11-11",
+      "region": "West",
+      "product": "Laptop",
+      "quantity": 1,
+      "unit_price": 55000,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0087",
+      "order_date": "2026-11-02",
+      "region": "South",
+      "product": "Headset",
+      "quantity": 2,
+      "unit_price": 3200,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0088",
+      "order_date": "2026-11-02",
+      "region": "North",
+      "product": "Keyboard",
+      "quantity": "",
+      "unit_price": 1500,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0089",
+      "order_date": "2026-11-18",
+      "region": "North",
+      "product": "Mouse",
+      "quantity": 1,
+      "unit_price": 800,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0090",
+      "order_date": "2026-11-11",
+      "region": "South",
+      "product": "Mouse",
+      "quantity": 3,
+      "unit_price": 800,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0091",
+      "order_date": "2026-11-17",
+      "region": "West",
+      "product": "Mouse",
+      "quantity": 5,
+      "unit_price": 800,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0092",
+      "order_date": "2026-11-23",
+      "region": "East",
+      "product": "Monitor",
+      "quantity": 5,
+      "unit_price": 12000,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0093",
+      "order_date": "2026-11-27",
+      "region": "West",
+      "product": "Monitor",
+      "quantity": 2,
+      "unit_price": 12000,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0094",
+      "order_date": "2026-11-04",
+      "region": "West",
+      "product": "Mouse",
+      "quantity": 4,
+      "unit_price": 800,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0095",
+      "order_date": "2026-11-03",
+      "region": "South",
+      "product": "Keyboard",
+      "quantity": 4,
+      "unit_price": 1500,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0096",
+      "order_date": "2026-11-07",
+      "region": "East",
+      "product": "Laptop",
+      "quantity": 1,
+      "unit_price": 55000,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0097",
+      "order_date": "2026-11-23",
+      "region": "East",
+      "product": "Monitor",
+      "quantity": 2,
+      "unit_price": 12000,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0098",
+      "order_date": "2026-11-05",
+      "region": "West",
+      "product": "Keyboard",
+      "quantity": 2,
+      "unit_price": 1500,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0099",
+      "order_date": "2026-11-13",
+      "region": "West",
+      "product": "Laptop",
+      "quantity": 2,
+      "unit_price": 55000,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0100",
+      "order_date": "2026-11-06",
+      "region": "West",
+      "product": "Monitor",
+      "quantity": 5,
+      "unit_price": 12000,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0101",
+      "order_date": "2026-11-11",
+      "region": "West",
+      "product": "Mouse",
+      "quantity": 2,
+      "unit_price": 800,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0102",
+      "order_date": "2026-11-11",
+      "region": "North",
+      "product": "Keyboard",
+      "quantity": 3,
+      "unit_price": 1500,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0103",
+      "order_date": "2026-11-11",
+      "region": "West",
+      "product": "Laptop",
+      "quantity": 4,
+      "unit_price": 55000,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0104",
+      "order_date": "2026-11-13",
+      "region": "East",
+      "product": "Laptop",
+      "quantity": 5,
+      "unit_price": 55000,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0105",
+      "order_date": "2026-11-10",
+      "region": "North",
+      "product": "Headset",
+      "quantity": 1,
+      "unit_price": 3200,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0106",
+      "order_date": "2026-11-04",
+      "region": "North",
+      "product": "Monitor",
+      "quantity": 3,
+      "unit_price": 12000,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0107",
+      "order_date": "2026-11-02",
+      "region": "South",
+      "product": "Keyboard",
+      "quantity": 3,
+      "unit_price": 1500,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0108",
+      "order_date": "2026-11-27",
+      "region": "West",
+      "product": "Monitor",
+      "quantity": 3,
+      "unit_price": 12000,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0109",
+      "order_date": "2026-11-05",
+      "region": "West",
+      "product": "Mouse",
+      "quantity": 3,
+      "unit_price": 800,
+      "channel": "partner"
+    },
+    {
+      "order_id": "ORD-0110",
+      "order_date": "2026-11-09",
+      "region": "North",
+      "product": "Laptop",
+      "quantity": 2,
+      "unit_price": 55000,
+      "channel": "partner"
+    }
+  ]
+}

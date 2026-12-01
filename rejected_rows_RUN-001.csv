@@ -1,0 +1,10 @@
+order_id,order_date,region,product,quantity,unit_price,channel,source,reject_reason
+ORD-0004,2026-10-14,,Laptop,1,55000,online,sales_online.csv,missing value
+ORD-0010,2026-10-18,South,Keyboard,1,,online,sales_online.csv,missing value
+ORD-0088,2026-11-02,North,Keyboard,,1500,partner,partner_api_response.json,missing value
+ORD-0016,2026-10-26 00:00:00,South,Monitor,-2,12000,online,sales_online.csv,invalid entry
+ORD-0046,,North,Headset,3,3200,store,sales_store.csv,invalid entry
+ORD-0052,2026-10-04 00:00:00,Mars,Monitor,3,12000,store,sales_store.csv,invalid entry
+ORD-0061,2026-10-16 00:00:00,East,Headset,1,0,store,sales_store.csv,invalid entry
+ORD-0041,2026-10-13 00:00:00,West,Headset,4,3200,store,sales_store.csv,duplicate order_id
+ORD-0002,2026-11-01 00:00:00,West,Headset,2,3200,partner,partner_api_response.json,duplicate order_id
